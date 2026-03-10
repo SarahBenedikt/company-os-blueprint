@@ -1,0 +1,11 @@
+# macOS
+.DS_Store
+
+# Editor files
+.idea/
+.vscode/
+*.swp
+
+# Secrets (never commit these)
+.env
+*.pem
